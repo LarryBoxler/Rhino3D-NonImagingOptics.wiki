@@ -5,7 +5,7 @@ The following is a list of commands available after installing the plugin with l
 
 ## System Setup Commands:  
 [NIRayFan](https://github.com/LarryBoxler/Rhino3D-NonImagingOptics/wiki/NIRayFan-Command)  
-NISetOpticalInterface    
+[NISetOpticalInterface](https://github.com/LarryBoxler/Rhino3D-NonImagingOptics/wiki/NISetOpticalInterface-Command)   
 NIRayTrace    
 NISurfaceTrace     
 
