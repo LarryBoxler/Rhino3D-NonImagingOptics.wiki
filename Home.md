@@ -6,9 +6,8 @@ The following is a list of commands available after installing the plugin with l
 ## System Setup Commands:  
 [NIRayFan](https://github.com/LarryBoxler/Rhino3D-NonImagingOptics/wiki/NIRayFan-Command)  
 [NISetOpticalInterface](https://github.com/LarryBoxler/Rhino3D-NonImagingOptics/wiki/NISetOpticalInterface-Command)   
-NIRayTrace    
-NISurfaceTrace     
-
+[NIRayTrace](https://github.com/LarryBoxler/Rhino3D-NonImagingOptics/wiki/NIRayTrace-Command)   
+[NISurfaceTrace](https://github.com/LarryBoxler/Rhino3D-NonImagingOptics/wiki/NISurfaceTrace-Command)
 ## Non Imaging 2D Curve commands:  
 NICartesianOvalConverge    
 NICartesianOvalDiverge     
