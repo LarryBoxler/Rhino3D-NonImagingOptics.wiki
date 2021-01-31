@@ -1,0 +1,29 @@
+# Welcome to the Rhino3D-NonImagingOptics Plugin wiki!
+
+The following is a list of commands available after installing the plugin with links for further information:
+(All Commands begin with the prefix NI)
+
+## System Setup Commands:  
+NIRayFan      
+NISetOpticalInterface    
+NIRayTrace    
+NISurfaceTrace     
+
+## Non Imaging 2D Curve commands:  
+NICartesianOvalConverge    
+NICartesianOvalDiverge     
+NICartesianOvalParallel    
+NIConvergingOvalPtPt  
+NIDivergingOvalPtPt  
+NIEllipse  
+NIHyperbola  
+NIPlaneWaveOvalPt  
+NIReflectingOvalPtPt  
+NITiltedParabola  
+NIUnwindingInvolute  
+NIUnwindingMacroEllipse  
+NIUnwindingMacroParabola  
+NIWindingInvolute  
+NIWindingMacroEllipse  
+NIWindingMacroParabola     
+
